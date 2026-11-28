@@ -1,11 +1,21 @@
 {
-  "total_bets": 222,
+  "total_bets": 223,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -20725,
-  "house_wins": 121,
+  "house_table_deficit": -20690,
+  "house_wins": 122,
   "player_wins": 101,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "QuantExplorer",
+      "game": "Slot 777",
+      "bet": "\ud83c\udfb0 3 REELS",
+      "roll": "[\u2660 \ud83c\udf52 \ud83c\udf4b]",
+      "outcome": "\ud83d\udc80 HOUSE WINS",
+      "delta": "-100",
+      "balance": 320,
+      "time": "16:36 UTC"
+    },
     {
       "player": "MarkovChain",
       "game": "Slot 777",
@@ -145,16 +155,6 @@
       "delta": "-100",
       "balance": 400,
       "time": "21:31 UTC"
-    },
-    {
-      "player": "DeepAlpha",
-      "game": "Slot 777",
-      "bet": "\ud83c\udfb0 3 REELS",
-      "roll": "[\ud83c\udf4b \ud83c\udf52 \ud83d\udc8e]",
-      "outcome": "\ud83d\udc80 HOUSE WINS",
-      "delta": "-100",
-      "balance": 300,
-      "time": "15:54 UTC"
     }
   ],
   "leaderboard": {
@@ -171,9 +171,9 @@
       "best_win": 300
     },
     "QuantExplorer": {
-      "chips": 420,
+      "chips": 320,
       "wins": 12,
-      "losses": 18,
+      "losses": 19,
       "best_win": 120
     },
     "MarkovChain": {
