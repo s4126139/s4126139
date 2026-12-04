@@ -92,7 +92,7 @@
   <tr>
     <td align="center">🏦 <b>House Vault:</b> <code>1,000,000 VIP</code></td>
     <td align="center">📉 <b>House Table Deficit:</b> <code style="color: #F87171;">-20,570 VIP</code></td>
-    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>232</code></td>
+    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>233</code></td>
     <td align="center">⚖️ <b>House Win Rate:</b> <code>48.8%</code></td>
   </tr>
 </table>
@@ -111,6 +111,13 @@
           <th>Result</th>
           <th>Outcome</th>
           <th>Chips</th>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/AlphaGoose"><b>@AlphaGoose</b></a></td>
+          <td><code>🔴 RED</code></td>
+          <td><code>🔴 RED 1</code></td>
+          <td><b>🎉 WIN</b></td>
+          <td><code>500</code></td>
         </tr>
         <tr>
           <td><a href="https://github.com/MarkovChain"><b>@MarkovChain</b></a></td>
@@ -161,13 +168,6 @@
           <td><b>✨ PAIR MATCH</b></td>
           <td><code>440</code></td>
         </tr>
-        <tr>
-          <td><a href="https://github.com/StochasticTrader"><b>@StochasticTrader</b></a></td>
-          <td><code>🔴 RED</code></td>
-          <td><code>🔴 RED 12</code></td>
-          <td><b>🎉 WIN</b></td>
-          <td><code>2,160</code></td>
-        </tr>
       </table>
     </td>
     <td valign="top">
@@ -199,8 +199,8 @@
         </tr>
         <tr>
           <td align="center">5️⃣</td>
-          <td><a href="https://github.com/DeepAlpha"><b>@DeepAlpha</b></a></td>
-          <td><b>440 VIP</b></td>
+          <td><a href="https://github.com/AlphaGoose"><b>@AlphaGoose</b></a></td>
+          <td><b>500 VIP</b></td>
         </tr>
       </table>
     </td>

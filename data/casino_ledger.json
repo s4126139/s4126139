@@ -1,11 +1,21 @@
 {
-  "total_bets": 232,
+  "total_bets": 233,
   "house_vault_reserve": 1000000,
   "house_table_deficit": -20570,
   "house_wins": 126,
-  "player_wins": 106,
+  "player_wins": 107,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "AlphaGoose",
+      "game": "Roulette",
+      "bet": "\ud83d\udd34 RED",
+      "roll": "\ud83d\udd34 RED 1",
+      "outcome": "\ud83c\udf89 WIN",
+      "delta": "+100",
+      "balance": 500,
+      "time": "20:17 UTC"
+    },
     {
       "player": "MarkovChain",
       "game": "Roulette",
@@ -145,16 +155,6 @@
       "delta": "+100",
       "balance": 2060,
       "time": "02:38 UTC"
-    },
-    {
-      "player": "QuantExplorer",
-      "game": "Slot 777",
-      "bet": "\ud83c\udfb0 3 REELS",
-      "roll": "[\ud83d\udd14 \ud83c\udf4b \ud83d\udd14]",
-      "outcome": "\u2728 PAIR MATCH",
-      "delta": "+20",
-      "balance": 520,
-      "time": "18:06 UTC"
     }
   ],
   "leaderboard": {
@@ -201,8 +201,8 @@
       "best_win": 400
     },
     "AlphaGoose": {
-      "chips": 400,
-      "wins": 12,
+      "chips": 500,
+      "wins": 13,
       "losses": 16,
       "best_win": 400
     }
