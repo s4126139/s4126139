@@ -1,11 +1,21 @@
 {
-  "total_bets": 233,
+  "total_bets": 234,
   "house_vault_reserve": 1000000,
   "house_table_deficit": -20570,
   "house_wins": 126,
-  "player_wins": 107,
+  "player_wins": 108,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "BayesMaster",
+      "game": "Roulette",
+      "bet": "\u26ab BLACK",
+      "roll": "\u26ab BLACK 13",
+      "outcome": "\ud83c\udf89 WIN",
+      "delta": "+100",
+      "balance": 240,
+      "time": "05:58 UTC"
+    },
     {
       "player": "AlphaGoose",
       "game": "Roulette",
@@ -145,16 +155,6 @@
       "delta": "-100",
       "balance": 140,
       "time": "13:27 UTC"
-    },
-    {
-      "player": "StochasticTrader",
-      "game": "Roulette",
-      "bet": "\u26ab BLACK",
-      "roll": "\u26ab BLACK 33",
-      "outcome": "\ud83c\udf89 WIN",
-      "delta": "+100",
-      "balance": 2060,
-      "time": "02:38 UTC"
     }
   ],
   "leaderboard": {
@@ -183,8 +183,8 @@
       "best_win": 3500
     },
     "BayesMaster": {
-      "chips": 140,
-      "wins": 13,
+      "chips": 240,
+      "wins": 14,
       "losses": 18,
       "best_win": 400
     },
