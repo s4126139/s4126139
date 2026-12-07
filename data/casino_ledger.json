@@ -1,11 +1,21 @@
 {
-  "total_bets": 239,
+  "total_bets": 240,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -20485,
-  "house_wins": 129,
+  "house_table_deficit": -20450,
+  "house_wins": 130,
   "player_wins": 110,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "BayesMaster",
+      "game": "Roulette",
+      "bet": "\ud83d\udd34 RED",
+      "roll": "\u26ab BLACK 4",
+      "outcome": "\ud83d\udc80 HOUSE WINS",
+      "delta": "-100",
+      "balance": 60,
+      "time": "21:23 UTC"
+    },
     {
       "player": "StochasticTrader",
       "game": "Slot 777",
@@ -145,16 +155,6 @@
       "delta": "+20",
       "balance": 440,
       "time": "22:27 UTC"
-    },
-    {
-      "player": "StochasticTrader",
-      "game": "Roulette",
-      "bet": "\ud83d\udd34 RED",
-      "roll": "\ud83d\udd34 RED 12",
-      "outcome": "\ud83c\udf89 WIN",
-      "delta": "+100",
-      "balance": 2160,
-      "time": "12:56 UTC"
     }
   ],
   "leaderboard": {
@@ -183,9 +183,9 @@
       "best_win": 3500
     },
     "BayesMaster": {
-      "chips": 160,
+      "chips": 60,
       "wins": 15,
-      "losses": 19,
+      "losses": 20,
       "best_win": 400
     },
     "DeepAlpha": {

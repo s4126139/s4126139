@@ -91,8 +91,8 @@
 <table width="100%">
   <tr>
     <td align="center">🏦 <b>House Vault:</b> <code>1,000,000 VIP</code></td>
-    <td align="center">📉 <b>House Table Deficit:</b> <code style="color: #F87171;">-20,485 VIP</code></td>
-    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>239</code></td>
+    <td align="center">📉 <b>House Table Deficit:</b> <code style="color: #F87171;">-20,450 VIP</code></td>
+    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>240</code></td>
     <td align="center">⚖️ <b>House Win Rate:</b> <code>48.8%</code></td>
   </tr>
 </table>
@@ -111,6 +111,13 @@
           <th>Result</th>
           <th>Outcome</th>
           <th>Chips</th>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/BayesMaster"><b>@BayesMaster</b></a></td>
+          <td><code>🔴 RED</code></td>
+          <td><code>⚫ BLACK 4</code></td>
+          <td><b>💀 HOUSE WINS</b></td>
+          <td><code>60</code></td>
         </tr>
         <tr>
           <td><a href="https://github.com/StochasticTrader"><b>@StochasticTrader</b></a></td>
@@ -160,13 +167,6 @@
           <td><code>🔴 RED 1</code></td>
           <td><b>🎉 WIN</b></td>
           <td><code>500</code></td>
-        </tr>
-        <tr>
-          <td><a href="https://github.com/MarkovChain"><b>@MarkovChain</b></a></td>
-          <td><code>🔴 RED</code></td>
-          <td><code>⚫ BLACK 20</code></td>
-          <td><b>💀 HOUSE WINS</b></td>
-          <td><code>4,660</code></td>
         </tr>
       </table>
     </td>
