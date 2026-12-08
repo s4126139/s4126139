@@ -1,11 +1,21 @@
 {
-  "total_bets": 241,
+  "total_bets": 242,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -20415,
-  "house_wins": 131,
+  "house_table_deficit": -20380,
+  "house_wins": 132,
   "player_wins": 110,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "BayesMaster",
+      "game": "Slot 777",
+      "bet": "\ud83c\udfb0 3 REELS",
+      "roll": "[\ud83c\udf4b \ud83c\udf52 \u2660]",
+      "outcome": "\ud83d\udc80 HOUSE WINS",
+      "delta": "-100",
+      "balance": 400,
+      "time": "23:05 UTC"
+    },
     {
       "player": "StochasticTrader",
       "game": "Roulette",
@@ -145,16 +155,6 @@
       "delta": "+100",
       "balance": 440,
       "time": "20:48 UTC"
-    },
-    {
-      "player": "QuantExplorer",
-      "game": "Slot 777",
-      "bet": "\ud83c\udfb0 3 REELS",
-      "roll": "[\ud83c\udf52 \ud83c\udf4b \u2660]",
-      "outcome": "\ud83d\udc80 HOUSE WINS",
-      "delta": "-100",
-      "balance": 340,
-      "time": "06:06 UTC"
     }
   ],
   "leaderboard": {
@@ -183,9 +183,9 @@
       "best_win": 3500
     },
     "BayesMaster": {
-      "chips": 60,
+      "chips": 400,
       "wins": 15,
-      "losses": 20,
+      "losses": 21,
       "best_win": 400
     },
     "DeepAlpha": {
