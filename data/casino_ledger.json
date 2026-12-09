@@ -1,11 +1,21 @@
 {
-  "total_bets": 242,
+  "total_bets": 243,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -20380,
+  "house_table_deficit": -20680,
   "house_wins": 132,
-  "player_wins": 110,
+  "player_wins": 111,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "MarkovChain",
+      "game": "Slot 777",
+      "bet": "\ud83c\udfb0 3 REELS",
+      "roll": "[\u2660 \u2660 \u2660]",
+      "outcome": "\ud83c\udf89 TRIPLE MATCH",
+      "delta": "+300",
+      "balance": 4860,
+      "time": "09:36 UTC"
+    },
     {
       "player": "BayesMaster",
       "game": "Slot 777",
@@ -145,16 +155,6 @@
       "delta": "-100",
       "balance": 340,
       "time": "14:13 UTC"
-    },
-    {
-      "player": "QuantExplorer",
-      "game": "Roulette",
-      "bet": "\ud83d\udd34 RED",
-      "roll": "\ud83d\udd34 RED 7",
-      "outcome": "\ud83c\udf89 WIN",
-      "delta": "+100",
-      "balance": 440,
-      "time": "20:48 UTC"
     }
   ],
   "leaderboard": {
@@ -177,8 +177,8 @@
       "best_win": 120
     },
     "MarkovChain": {
-      "chips": 4560,
-      "wins": 18,
+      "chips": 4860,
+      "wins": 19,
       "losses": 16,
       "best_win": 3500
     },
