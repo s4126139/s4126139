@@ -92,7 +92,7 @@
   <tr>
     <td align="center">🏦 <b>House Vault:</b> <code>1,000,000 VIP</code></td>
     <td align="center">📉 <b>House Table Deficit:</b> <code style="color: #F87171;">-20,645 VIP</code></td>
-    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>244</code></td>
+    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>245</code></td>
     <td align="center">⚖️ <b>House Win Rate:</b> <code>48.8%</code></td>
   </tr>
 </table>
@@ -111,6 +111,13 @@
           <th>Result</th>
           <th>Outcome</th>
           <th>Chips</th>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/BayesMaster"><b>@BayesMaster</b></a></td>
+          <td><code>🔴 RED</code></td>
+          <td><code>🔴 RED 25</code></td>
+          <td><b>🎉 WIN</b></td>
+          <td><code>500</code></td>
         </tr>
         <tr>
           <td><a href="https://github.com/EntropyHedge"><b>@EntropyHedge</b></a></td>
@@ -161,13 +168,6 @@
           <td><b>✨ PAIR MATCH</b></td>
           <td><code>160</code></td>
         </tr>
-        <tr>
-          <td><a href="https://github.com/MarkovChain"><b>@MarkovChain</b></a></td>
-          <td><code>🔴 RED</code></td>
-          <td><code>⚫ BLACK 28</code></td>
-          <td><b>💀 HOUSE WINS</b></td>
-          <td><code>4,560</code></td>
-        </tr>
       </table>
     </td>
     <td valign="top">
@@ -194,12 +194,12 @@
         </tr>
         <tr>
           <td align="center">4️⃣</td>
-          <td><a href="https://github.com/EntropyHedge"><b>@EntropyHedge</b></a></td>
+          <td><a href="https://github.com/BayesMaster"><b>@BayesMaster</b></a></td>
           <td><b>500 VIP</b></td>
         </tr>
         <tr>
           <td align="center">5️⃣</td>
-          <td><a href="https://github.com/AlphaGoose"><b>@AlphaGoose</b></a></td>
+          <td><a href="https://github.com/EntropyHedge"><b>@EntropyHedge</b></a></td>
           <td><b>500 VIP</b></td>
         </tr>
       </table>

@@ -1,11 +1,21 @@
 {
-  "total_bets": 244,
+  "total_bets": 245,
   "house_vault_reserve": 1000000,
   "house_table_deficit": -20645,
   "house_wins": 133,
-  "player_wins": 111,
+  "player_wins": 112,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "BayesMaster",
+      "game": "Roulette",
+      "bet": "\ud83d\udd34 RED",
+      "roll": "\ud83d\udd34 RED 25",
+      "outcome": "\ud83c\udf89 WIN",
+      "delta": "+100",
+      "balance": 500,
+      "time": "19:12 UTC"
+    },
     {
       "player": "EntropyHedge",
       "game": "Slot 777",
@@ -145,16 +155,6 @@
       "delta": "-100",
       "balance": 140,
       "time": "17:48 UTC"
-    },
-    {
-      "player": "BayesMaster",
-      "game": "Roulette",
-      "bet": "\u26ab BLACK",
-      "roll": "\u26ab BLACK 17",
-      "outcome": "\ud83c\udf89 WIN",
-      "delta": "+100",
-      "balance": 240,
-      "time": "13:32 UTC"
     }
   ],
   "leaderboard": {
@@ -183,8 +183,8 @@
       "best_win": 3500
     },
     "BayesMaster": {
-      "chips": 400,
-      "wins": 15,
+      "chips": 500,
+      "wins": 16,
       "losses": 21,
       "best_win": 400
     },
