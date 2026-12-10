@@ -1,11 +1,21 @@
 {
-  "total_bets": 243,
+  "total_bets": 244,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -20680,
-  "house_wins": 132,
+  "house_table_deficit": -20645,
+  "house_wins": 133,
   "player_wins": 111,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "EntropyHedge",
+      "game": "Slot 777",
+      "bet": "\ud83c\udfb0 3 REELS",
+      "roll": "[\ud83d\udd14 \ud83c\udf4b \ud83c\udf52]",
+      "outcome": "\ud83d\udc80 HOUSE WINS",
+      "delta": "-100",
+      "balance": 500,
+      "time": "02:22 UTC"
+    },
     {
       "player": "MarkovChain",
       "game": "Slot 777",
@@ -145,16 +155,6 @@
       "delta": "+100",
       "balance": 240,
       "time": "13:32 UTC"
-    },
-    {
-      "player": "QuantExplorer",
-      "game": "Slot 777",
-      "bet": "\ud83c\udfb0 3 REELS",
-      "roll": "[\ud83c\udf4b \u2660 \ud83d\udc8e]",
-      "outcome": "\ud83d\udc80 HOUSE WINS",
-      "delta": "-100",
-      "balance": 340,
-      "time": "14:13 UTC"
     }
   ],
   "leaderboard": {
@@ -195,9 +195,9 @@
       "best_win": 120
     },
     "EntropyHedge": {
-      "chips": 600,
+      "chips": 500,
       "wins": 16,
-      "losses": 14,
+      "losses": 15,
       "best_win": 400
     },
     "AlphaGoose": {
