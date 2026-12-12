@@ -1,11 +1,21 @@
 {
-  "total_bets": 247,
+  "total_bets": 248,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -20575,
+  "house_table_deficit": -20595,
   "house_wins": 135,
-  "player_wins": 112,
+  "player_wins": 113,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "StochasticTrader",
+      "game": "Slot 777",
+      "bet": "\ud83c\udfb0 3 REELS",
+      "roll": "[\ud83c\udf52 \ud83c\udf52 \u2660]",
+      "outcome": "\u2728 PAIR MATCH",
+      "delta": "+20",
+      "balance": 2080,
+      "time": "23:40 UTC"
+    },
     {
       "player": "BayesMaster",
       "game": "Roulette",
@@ -145,22 +155,12 @@
       "delta": "+100",
       "balance": 240,
       "time": "05:58 UTC"
-    },
-    {
-      "player": "AlphaGoose",
-      "game": "Roulette",
-      "bet": "\ud83d\udd34 RED",
-      "roll": "\ud83d\udd34 RED 1",
-      "outcome": "\ud83c\udf89 WIN",
-      "delta": "+100",
-      "balance": 500,
-      "time": "20:17 UTC"
     }
   ],
   "leaderboard": {
     "StochasticTrader": {
-      "chips": 2060,
-      "wins": 16,
+      "chips": 2080,
+      "wins": 17,
       "losses": 22,
       "best_win": 2500
     },
