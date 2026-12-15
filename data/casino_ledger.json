@@ -1,11 +1,21 @@
 {
-  "total_bets": 251,
+  "total_bets": 252,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -20490,
-  "house_wins": 138,
+  "house_table_deficit": -20455,
+  "house_wins": 139,
   "player_wins": 113,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "StochasticTrader",
+      "game": "Slot 777",
+      "bet": "\ud83c\udfb0 3 REELS",
+      "roll": "[\ud83c\udf52 \ud83d\udd14 \ud83d\udc8e]",
+      "outcome": "\ud83d\udc80 HOUSE WINS",
+      "delta": "-100",
+      "balance": 1980,
+      "time": "18:17 UTC"
+    },
     {
       "player": "AlphaGoose",
       "game": "Slot 777",
@@ -145,23 +155,13 @@
       "delta": "+20",
       "balance": 160,
       "time": "22:37 UTC"
-    },
-    {
-      "player": "MarkovChain",
-      "game": "Roulette",
-      "bet": "\ud83d\udd34 RED",
-      "roll": "\u26ab BLACK 28",
-      "outcome": "\ud83d\udc80 HOUSE WINS",
-      "delta": "-100",
-      "balance": 4560,
-      "time": "12:52 UTC"
     }
   ],
   "leaderboard": {
     "StochasticTrader": {
-      "chips": 2080,
+      "chips": 1980,
       "wins": 17,
-      "losses": 22,
+      "losses": 23,
       "best_win": 2500
     },
     "s4126139": {
