@@ -91,8 +91,8 @@
 <table width="100%">
   <tr>
     <td align="center">🏦 <b>House Vault:</b> <code>1,000,000 VIP</code></td>
-    <td align="center">📉 <b>House Table Deficit:</b> <code style="color: #F87171;">-20,440 VIP</code></td>
-    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>254</code></td>
+    <td align="center">📉 <b>House Table Deficit:</b> <code style="color: #F87171;">-20,405 VIP</code></td>
+    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>255</code></td>
     <td align="center">⚖️ <b>House Win Rate:</b> <code>48.8%</code></td>
   </tr>
 </table>
@@ -111,6 +111,13 @@
           <th>Result</th>
           <th>Outcome</th>
           <th>Chips</th>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/AlphaGoose"><b>@AlphaGoose</b></a></td>
+          <td><code>🟢 ZERO</code></td>
+          <td><code>⚫ BLACK 2</code></td>
+          <td><b>💀 HOUSE WINS</b></td>
+          <td><code>300</code></td>
         </tr>
         <tr>
           <td><a href="https://github.com/BayesMaster"><b>@BayesMaster</b></a></td>
@@ -161,13 +168,6 @@
           <td><b>✨ PAIR MATCH</b></td>
           <td><code>2,080</code></td>
         </tr>
-        <tr>
-          <td><a href="https://github.com/BayesMaster"><b>@BayesMaster</b></a></td>
-          <td><code>🟢 ZERO</code></td>
-          <td><code>🔴 RED 18</code></td>
-          <td><b>💀 HOUSE WINS</b></td>
-          <td><code>400</code></td>
-        </tr>
       </table>
     </td>
     <td valign="top">
@@ -199,8 +199,8 @@
         </tr>
         <tr>
           <td align="center">5️⃣</td>
-          <td><a href="https://github.com/AlphaGoose"><b>@AlphaGoose</b></a></td>
-          <td><b>400 VIP</b></td>
+          <td><a href="https://github.com/QuantExplorer"><b>@QuantExplorer</b></a></td>
+          <td><b>340 VIP</b></td>
         </tr>
       </table>
     </td>
