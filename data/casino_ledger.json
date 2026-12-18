@@ -1,11 +1,21 @@
 {
-  "total_bets": 258,
+  "total_bets": 259,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -20370,
-  "house_wins": 142,
+  "house_table_deficit": -20335,
+  "house_wins": 143,
   "player_wins": 116,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "MarkovChain",
+      "game": "Roulette",
+      "bet": "\ud83d\udfe2 ZERO",
+      "roll": "\u26ab BLACK 2",
+      "outcome": "\ud83d\udc80 HOUSE WINS",
+      "delta": "-100",
+      "balance": 4660,
+      "time": "10:18 UTC"
+    },
     {
       "player": "DeepAlpha",
       "game": "Slot 777",
@@ -145,16 +155,6 @@
       "delta": "+100",
       "balance": 500,
       "time": "19:12 UTC"
-    },
-    {
-      "player": "EntropyHedge",
-      "game": "Slot 777",
-      "bet": "\ud83c\udfb0 3 REELS",
-      "roll": "[\ud83d\udd14 \ud83c\udf4b \ud83c\udf52]",
-      "outcome": "\ud83d\udc80 HOUSE WINS",
-      "delta": "-100",
-      "balance": 500,
-      "time": "02:22 UTC"
     }
   ],
   "leaderboard": {
@@ -177,9 +177,9 @@
       "best_win": 120
     },
     "MarkovChain": {
-      "chips": 4760,
+      "chips": 4660,
       "wins": 19,
-      "losses": 17,
+      "losses": 18,
       "best_win": 3500
     },
     "BayesMaster": {
