@@ -91,8 +91,8 @@
 <table width="100%">
   <tr>
     <td align="center">🏦 <b>House Vault:</b> <code>1,000,000 VIP</code></td>
-    <td align="center">📉 <b>House Table Deficit:</b> <code style="color: #F87171;">-20,250 VIP</code></td>
-    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>263</code></td>
+    <td align="center">📉 <b>House Table Deficit:</b> <code style="color: #F87171;">-20,215 VIP</code></td>
+    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>264</code></td>
     <td align="center">⚖️ <b>House Win Rate:</b> <code>48.8%</code></td>
   </tr>
 </table>
@@ -111,6 +111,13 @@
           <th>Result</th>
           <th>Outcome</th>
           <th>Chips</th>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/QuantExplorer"><b>@QuantExplorer</b></a></td>
+          <td><code>⚫ BLACK</code></td>
+          <td><code>🔴 RED 9</code></td>
+          <td><b>💀 HOUSE WINS</b></td>
+          <td><code>360</code></td>
         </tr>
         <tr>
           <td><a href="https://github.com/MarkovChain"><b>@MarkovChain</b></a></td>
@@ -161,13 +168,6 @@
           <td><b>🎉 WIN</b></td>
           <td><code>400</code></td>
         </tr>
-        <tr>
-          <td><a href="https://github.com/QuantExplorer"><b>@QuantExplorer</b></a></td>
-          <td><code>🔴 RED</code></td>
-          <td><code>🔴 RED 14</code></td>
-          <td><b>🎉 WIN</b></td>
-          <td><code>440</code></td>
-        </tr>
       </table>
     </td>
     <td valign="top">
@@ -194,13 +194,13 @@
         </tr>
         <tr>
           <td align="center">4️⃣</td>
-          <td><a href="https://github.com/QuantExplorer"><b>@QuantExplorer</b></a></td>
-          <td><b>460 VIP</b></td>
+          <td><a href="https://github.com/EntropyHedge"><b>@EntropyHedge</b></a></td>
+          <td><b>400 VIP</b></td>
         </tr>
         <tr>
           <td align="center">5️⃣</td>
-          <td><a href="https://github.com/EntropyHedge"><b>@EntropyHedge</b></a></td>
-          <td><b>400 VIP</b></td>
+          <td><a href="https://github.com/QuantExplorer"><b>@QuantExplorer</b></a></td>
+          <td><b>360 VIP</b></td>
         </tr>
       </table>
     </td>
