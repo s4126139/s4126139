@@ -1,11 +1,21 @@
 {
-  "total_bets": 266,
+  "total_bets": 267,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -20145,
-  "house_wins": 149,
+  "house_table_deficit": -20110,
+  "house_wins": 150,
   "player_wins": 117,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "EntropyHedge",
+      "game": "Roulette",
+      "bet": "\u26ab BLACK",
+      "roll": "\ud83d\udd34 RED 9",
+      "outcome": "\ud83d\udc80 HOUSE WINS",
+      "delta": "-100",
+      "balance": 300,
+      "time": "09:54 UTC"
+    },
     {
       "player": "StochasticTrader",
       "game": "Roulette",
@@ -145,16 +155,6 @@
       "delta": "-100",
       "balance": 400,
       "time": "09:06 UTC"
-    },
-    {
-      "player": "StochasticTrader",
-      "game": "Slot 777",
-      "bet": "\ud83c\udfb0 3 REELS",
-      "roll": "[\ud83c\udf52 \ud83d\udd14 \ud83d\udc8e]",
-      "outcome": "\ud83d\udc80 HOUSE WINS",
-      "delta": "-100",
-      "balance": 1980,
-      "time": "18:17 UTC"
     }
   ],
   "leaderboard": {
@@ -195,9 +195,9 @@
       "best_win": 120
     },
     "EntropyHedge": {
-      "chips": 400,
+      "chips": 300,
       "wins": 16,
-      "losses": 16,
+      "losses": 17,
       "best_win": 400
     },
     "AlphaGoose": {
