@@ -91,8 +91,8 @@
 <table width="100%">
   <tr>
     <td align="center">🏦 <b>House Vault:</b> <code>1,000,000 VIP</code></td>
-    <td align="center">📉 <b>House Table Deficit:</b> <code style="color: #F87171;">-20,095 VIP</code></td>
-    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>272</code></td>
+    <td align="center">📉 <b>House Table Deficit:</b> <code style="color: #F87171;">-20,060 VIP</code></td>
+    <td align="center">🎲 <b>Total Bot Wagers:</b> <code>273</code></td>
     <td align="center">⚖️ <b>House Win Rate:</b> <code>48.8%</code></td>
   </tr>
 </table>
@@ -111,6 +111,13 @@
           <th>Result</th>
           <th>Outcome</th>
           <th>Chips</th>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/QuantExplorer"><b>@QuantExplorer</b></a></td>
+          <td><code>🟢 ZERO</code></td>
+          <td><code>⚫ BLACK 10</code></td>
+          <td><b>💀 HOUSE WINS</b></td>
+          <td><code>360</code></td>
         </tr>
         <tr>
           <td><a href="https://github.com/MarkovChain"><b>@MarkovChain</b></a></td>
@@ -161,13 +168,6 @@
           <td><b>💀 HOUSE WINS</b></td>
           <td><code>1,780</code></td>
         </tr>
-        <tr>
-          <td><a href="https://github.com/BayesMaster"><b>@BayesMaster</b></a></td>
-          <td><code>🟢 ZERO</code></td>
-          <td><code>🔴 RED 21</code></td>
-          <td><b>💀 HOUSE WINS</b></td>
-          <td><code>220</code></td>
-        </tr>
       </table>
     </td>
     <td valign="top">
@@ -195,7 +195,7 @@
         <tr>
           <td align="center">4️⃣</td>
           <td><a href="https://github.com/QuantExplorer"><b>@QuantExplorer</b></a></td>
-          <td><b>460 VIP</b></td>
+          <td><b>360 VIP</b></td>
         </tr>
         <tr>
           <td align="center">5️⃣</td>
