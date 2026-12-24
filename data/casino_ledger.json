@@ -1,11 +1,21 @@
 {
-  "total_bets": 278,
+  "total_bets": 279,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -19995,
-  "house_wins": 155,
+  "house_table_deficit": -19960,
+  "house_wins": 156,
   "player_wins": 123,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "EntropyHedge",
+      "game": "Slot 777",
+      "bet": "\ud83c\udfb0 3 REELS",
+      "roll": "[\ud83c\udf52 \ud83c\udf4b \u2660]",
+      "outcome": "\ud83d\udc80 HOUSE WINS",
+      "delta": "-100",
+      "balance": 200,
+      "time": "04:51 UTC"
+    },
     {
       "player": "BayesMaster",
       "game": "Roulette",
@@ -145,16 +155,6 @@
       "delta": "-100",
       "balance": 220,
       "time": "22:45 UTC"
-    },
-    {
-      "player": "QuantExplorer",
-      "game": "Roulette",
-      "bet": "\u26ab BLACK",
-      "roll": "\ud83d\udd34 RED 9",
-      "outcome": "\ud83d\udc80 HOUSE WINS",
-      "delta": "-100",
-      "balance": 360,
-      "time": "16:30 UTC"
     }
   ],
   "leaderboard": {
@@ -195,9 +195,9 @@
       "best_win": 120
     },
     "EntropyHedge": {
-      "chips": 300,
+      "chips": 200,
       "wins": 16,
-      "losses": 17,
+      "losses": 18,
       "best_win": 400
     },
     "AlphaGoose": {
