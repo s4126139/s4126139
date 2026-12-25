@@ -1,11 +1,21 @@
 {
-  "total_bets": 283,
+  "total_bets": 284,
   "house_vault_reserve": 1000000,
   "house_table_deficit": -19820,
   "house_wins": 160,
-  "player_wins": 123,
+  "player_wins": 124,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "DeepAlpha",
+      "game": "Roulette",
+      "bet": "\ud83d\udd34 RED",
+      "roll": "\ud83d\udd34 RED 27",
+      "outcome": "\ud83c\udf89 WIN",
+      "delta": "+100",
+      "balance": 440,
+      "time": "21:05 UTC"
+    },
     {
       "player": "QuantExplorer",
       "game": "Roulette",
@@ -145,16 +155,6 @@
       "delta": "+100",
       "balance": 460,
       "time": "03:55 UTC"
-    },
-    {
-      "player": "StochasticTrader",
-      "game": "Roulette",
-      "bet": "\ud83d\udd34 RED",
-      "roll": "\ud83d\udd34 RED 23",
-      "outcome": "\ud83c\udf89 WIN",
-      "delta": "+100",
-      "balance": 1880,
-      "time": "23:02 UTC"
     }
   ],
   "leaderboard": {
@@ -189,8 +189,8 @@
       "best_win": 400
     },
     "DeepAlpha": {
-      "chips": 340,
-      "wins": 14,
+      "chips": 440,
+      "wins": 15,
       "losses": 20,
       "best_win": 120
     },
