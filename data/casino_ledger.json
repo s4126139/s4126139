@@ -1,11 +1,21 @@
 {
-  "total_bets": 293,
+  "total_bets": 294,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -20005,
+  "house_table_deficit": -20025,
   "house_wins": 165,
-  "player_wins": 128,
+  "player_wins": 129,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "BayesMaster",
+      "game": "Slot 777",
+      "bet": "\ud83c\udfb0 3 REELS",
+      "roll": "[\u2660 \ud83c\udf4b \u2660]",
+      "outcome": "\u2728 PAIR MATCH",
+      "delta": "+20",
+      "balance": 160,
+      "time": "02:45 UTC"
+    },
     {
       "player": "AlphaGoose",
       "game": "Slot 777",
@@ -145,16 +155,6 @@
       "delta": "-100",
       "balance": 100,
       "time": "15:24 UTC"
-    },
-    {
-      "player": "EntropyHedge",
-      "game": "Slot 777",
-      "bet": "\ud83c\udfb0 3 REELS",
-      "roll": "[\ud83c\udf52 \ud83c\udf4b \u2660]",
-      "outcome": "\ud83d\udc80 HOUSE WINS",
-      "delta": "-100",
-      "balance": 200,
-      "time": "04:51 UTC"
     }
   ],
   "leaderboard": {
@@ -183,8 +183,8 @@
       "best_win": 3500
     },
     "BayesMaster": {
-      "chips": 140,
-      "wins": 18,
+      "chips": 160,
+      "wins": 19,
       "losses": 25,
       "best_win": 400
     },
