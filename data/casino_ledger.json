@@ -1,11 +1,21 @@
 {
-  "total_bets": 304,
+  "total_bets": 305,
   "house_vault_reserve": 1000000,
-  "house_table_deficit": -19820,
-  "house_wins": 172,
+  "house_table_deficit": -19785,
+  "house_wins": 173,
   "player_wins": 132,
   "house_win_rate": "48.8%",
   "recent_bets": [
+    {
+      "player": "MarkovChain",
+      "game": "Roulette",
+      "bet": "\ud83d\udfe2 ZERO",
+      "roll": "\ud83d\udd34 RED 1",
+      "outcome": "\ud83d\udc80 HOUSE WINS",
+      "delta": "-100",
+      "balance": 4660,
+      "time": "21:56 UTC"
+    },
     {
       "player": "BayesMaster",
       "game": "Slot 777",
@@ -145,16 +155,6 @@
       "delta": "-100",
       "balance": 340,
       "time": "20:20 UTC"
-    },
-    {
-      "player": "AlphaGoose",
-      "game": "Roulette",
-      "bet": "\ud83d\udd34 RED",
-      "roll": "\u26ab BLACK 31",
-      "outcome": "\ud83d\udc80 HOUSE WINS",
-      "delta": "-100",
-      "balance": 300,
-      "time": "15:02 UTC"
     }
   ],
   "leaderboard": {
@@ -177,9 +177,9 @@
       "best_win": 120
     },
     "MarkovChain": {
-      "chips": 4760,
+      "chips": 4660,
       "wins": 21,
-      "losses": 21,
+      "losses": 22,
       "best_win": 3500
     },
     "BayesMaster": {
